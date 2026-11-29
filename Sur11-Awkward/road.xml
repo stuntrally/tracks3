@@ -5,7 +5,7 @@
     <geom colN="3" colR="3" wsPm="4" lsPm="1" stBox="1 5.33599 25.320467" iDir="-1" iChk1="17"/>
     <stats length="1033.5997" width="12.417706" height="39.637" onTer="0" pipes="0" bnkAvg="10.541846" bnkMax="41.236618"/>
     <txt desc="A bizzare place where nothing makes sense. Yet there is a road here to follow."/>
-    <adv ice="Short and weird. Terrain has regular but random shapes and doesn&apos;t help road at all. Few obstacles, objects, fluids and fields. Keep on road, checkpoints are small."/>
+    <adv ice="Short, slow and weird. Terrain has regular but random shapes and doesn&apos;t help road at all. Few obstacles, objects, fluids and fields. Keep on road, checkpoints are small."/>
     <P pos="-109.383934 0 -91.87875" w="14.342646" aT="2"/>
     <P pos="-81.56126 0 -79.242355" w="12.2116375" aT="2" chkR="0.98056793"/>
     <P pos="-54.064865 0 -66.85961" w="12.2116375" aT="2" mtr="1"/>
