@@ -1,0 +1,17 @@
+<SplineRoad>
+    <mtr type="2" road="roadNgravel" pipe="pipeGlass" pipeW="pipe_wall_JDark"/>
+    <dim tcMul="0.1" tcW="0.2" tcP="0.1" tcPW="0.3" tcC="0.2" lenDim="1" widthSteps="8" heightOfs="0.1"/>
+    <mrg loop="0" skirtLen="1" skirtH="0.12" merge="1" mergeLen="180" lodPntLen="10" visDist="1000" visBehind="800"/>
+    <geom colN="4" colR="2" wsPm="4" lsPm="1" stBox="1.5 5 12" iDir="-1" iChk1="0"/>
+    <stats length="68.19452" width="9.761476" height="6.209654" onTer="100" pipes="0" bnkAvg="0.9496037" bnkMax="2.696298"/>
+    <txt desc="Tiny moons with gravity."/>
+    <adv ice="Test for spherical fields."/>
+    <P pos="-10.751581 -12.133993 -94.150986" w="8.619426" onTer="0" a="0" ar="0" aT="2" pipe="0.14659557"/>
+    <P pos="-10.957684 -9.87627 -80.9065" w="11.103338" onTer="0" a="0" ar="0" aT="2" pipe="0.17928956"/>
+    <P pos="-11.689251 -7.5954843 -72.74104" w="13.295027" onTer="0" a="0" ar="0" aT="2" pipe="0.21198356"/>
+    <P pos="-10.803101 -7.410966 -66.06421" w="10.957226" onTer="0" a="0" ar="0" aT="2" pipe="0.17928956"/>
+    <P pos="-11.528727 -7.8410435 -55.36185" w="8.619426" onTer="0" a="0" ar="0" aT="2" pipe="0.14659557"/>
+    <P pos="-12.269972 -7.7759614 -49.065907" w="8.619426" onTer="0" a="0" ar="0" aT="2" pipe="0.27709153"/>
+    <P pos="-13.000589 0 -40.466877" w="8.619426" a="0" ar="0" aT="2" pipe="0.14659557"/>
+    <P pos="-15.022318 -11.853469 -29.723566" w="8.619426" onTer="0" a="0" ar="0" aT="2" pipe="0.14659557"/>
+</SplineRoad>

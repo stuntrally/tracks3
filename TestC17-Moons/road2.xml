@@ -1,0 +1,24 @@
+<SplineRoad>
+    <mtr type="0" road="roadNgravel" pipe="pipeGlassViolet"/>
+    <dim tcMul="0.1" tcW="0.2" tcP="0.1" tcPW="0.3" tcC="0.2" lenDim="1" widthSteps="8" heightOfs="0.1"/>
+    <mrg loop="1" skirtLen="1" skirtH="0.12" merge="1" mergeLen="180" lodPntLen="10" visDist="1000" visBehind="800"/>
+    <geom colN="4" colR="2" wsPm="4" lsPm="1" stBox="1.5 5 12" iDir="-1" iChk1="0"/>
+    <stats length="1049.0507" width="11.254688" height="45.573975" onTer="100" pipes="45.797504" bnkAvg="0" bnkMax="0"/>
+    <txt desc=""/>
+    <adv ice=""/>
+    <P pos="230.83382 300.72525 -182.80647" w="11.254688" onTer="0" a="0" ar="0" aT="2" col="0"/>
+    <P pos="303.56537 297.9583 -154.38434" w="11.254688" onTer="0" a="0" ar="13.700337" aT="2" col="0"/>
+    <P pos="359.51434 296.73837 -112.14553" w="11.254688" onTer="0" a="0" ar="33.686275" aT="2" col="0"/>
+    <P pos="389.43872 296.75977 -61.172062" w="11.254688" onTer="0" a="0" ar="52.8425" aT="2" col="0"/>
+    <P pos="386.4392 298.31284 1.9473816" w="11.254688" onTer="0" a="0" ar="45.18235" aT="2" col="0"/>
+    <P pos="346.46753 303.40408 65.390045" w="11.254688" onTer="0" a="0" ar="30.107578" aT="2" col="0"/>
+    <P pos="263.82532 329.7909 168.78462" w="11.254688" onTer="0" a="0" ar="0" aT="2" col="0"/>
+    <P pos="230.39235 335.00986 201.5907" w="11.254688" onTer="0" a="0" ar="0" aT="2" col="0"/>
+    <P pos="202.9553 332.88928 216.44115" w="11.254688" onTer="0" a="0" ar="0" aT="2" col="0"/>
+    <P pos="174.5423 326.48737 186.11226" w="11.254688" onTer="0" a="0" ar="0" aT="2" col="0"/>
+    <P pos="139.92764 311.35745 140.09787" w="11.254688" onTer="0" a="0" ar="0" aT="2" col="0" pipe="1" wall="-1"/>
+    <P pos="97.36438 300.05368 61.380013" w="11.254688" onTer="0" a="0" ar="0" aT="2" col="0" pipe="1" wall="-1"/>
+    <P pos="83.077515 286.5105 -53.276134" w="11.254688" onTer="0" a="0" ar="0" aT="2" col="0" pipe="1" wall="-1"/>
+    <P pos="126.79102 281.696 -139.81764" w="11.254688" onTer="0" a="0" ar="0" aT="2" col="0" pipe="1" wall="-1"/>
+    <P pos="176.9988 289.2009 -168.49728" w="11.254688" onTer="0" a="0" ar="0" aT="2" col="0" pipe="1" wall="-1"/>
+</SplineRoad>
