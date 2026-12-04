@@ -1,0 +1,16 @@
+<SplineRoad>
+    <mtr type="2" road="roadNgravel" pipe="pipeGlass" pipeW="pipe_wall_JDark"/>
+    <dim tcMul="0.1" tcW="0.2" tcP="0.1" tcPW="0.3" tcC="0.2" lenDim="1" widthSteps="8" heightOfs="0.1"/>
+    <mrg loop="0" skirtLen="1" skirtH="0.12" merge="1" mergeLen="180" lodPntLen="10" visDist="1000" visBehind="800"/>
+    <geom colN="4" colR="2" wsPm="4" lsPm="1" stBox="1.5 5 12" iDir="-1" iChk1="1"/>
+    <stats length="142.16277" width="14.01165" height="66.1488" onTer="100" pipes="0" bnkAvg="5.0673413" bnkMax="17.724201"/>
+    <txt desc=""/>
+    <adv ice=""/>
+    <P pos="-31.628946 177.38689 -90.26243" w="13.863245" onTer="0" a="0" ar="17.72407" aT="2" col="0" pipe="0.14659557"/>
+    <P pos="-27.459753 156.98047 -82.7769" w="14.001544" onTer="0" a="0" ar="10.877015" aT="2" col="0" pipe="0.16294256"/>
+    <P pos="-22.551207 135.04399 -72.39216" w="14.179793" onTer="0" a="0" ar="0" aT="2" col="0" pipe="0.17928956"/>
+    <P pos="-16.902647 122.80329 -57.809532" w="14.499391" onTer="0" a="0" ar="0" aT="2" col="0" pipe="0.17928956"/>
+    <P pos="-9.309643 116.58786 -35.330997" w="14.009154" onTer="0" a="0" ar="0" aT="2" col="0" pipe="0.27709153"/>
+    <P pos="-3.5764582 114.19741 -16.684391" w="13.696393" onTer="0" a="0" ar="-4.0338" aT="2" col="0" pipe="0.14659557"/>
+    <P pos="5.216239 113.088715 7.682517" w="13.288241" onTer="0" a="0" ar="-13.03068" aT="2" col="0" pipe="0.14659557"/>
+</SplineRoad>
