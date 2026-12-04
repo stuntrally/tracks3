@@ -1,17 +1,25 @@
 <SplineRoad>
-    <mtr type="2" road="roadNgravel" pipe="pipeGlass" pipeW="pipe_wall_JDark"/>
-    <dim tcMul="0.1" tcW="0.2" tcP="0.1" tcPW="0.3" tcC="0.2" lenDim="1" widthSteps="8" heightOfs="0.1"/>
-    <mrg loop="0" skirtLen="1" skirtH="0.12" merge="1" mergeLen="180" lodPntLen="10" visDist="1000" visBehind="800"/>
-    <geom colN="4" colR="2" wsPm="4" lsPm="1" stBox="1.5 5 12" iDir="-1" iChk1="0"/>
-    <stats length="68.19452" width="9.761476" height="6.209654" onTer="100" pipes="0" bnkAvg="0.9496037" bnkMax="2.696298"/>
-    <txt desc="Tiny moons with gravity."/>
-    <adv ice="Test for spherical fields."/>
-    <P pos="-10.751581 -12.133993 -94.150986" w="8.619426" onTer="0" a="0" ar="0" aT="2" pipe="0.14659557"/>
-    <P pos="-10.957684 -9.87627 -80.9065" w="11.103338" onTer="0" a="0" ar="0" aT="2" pipe="0.17928956"/>
-    <P pos="-11.689251 -7.5954843 -72.74104" w="13.295027" onTer="0" a="0" ar="0" aT="2" pipe="0.21198356"/>
-    <P pos="-10.803101 -7.410966 -66.06421" w="10.957226" onTer="0" a="0" ar="0" aT="2" pipe="0.17928956"/>
-    <P pos="-11.528727 -7.8410435 -55.36185" w="8.619426" onTer="0" a="0" ar="0" aT="2" pipe="0.14659557"/>
-    <P pos="-12.269972 -7.7759614 -49.065907" w="8.619426" onTer="0" a="0" ar="0" aT="2" pipe="0.27709153"/>
-    <P pos="-13.000589 0 -40.466877" w="8.619426" a="0" ar="0" aT="2" pipe="0.14659557"/>
-    <P pos="-15.022318 -11.853469 -29.723566" w="8.619426" onTer="0" a="0" ar="0" aT="2" pipe="0.14659557"/>
+    <mtr type="0" road="roadIce" pipe="pipeGlassCyan" road2="roadStone"/>
+    <dim tcMul="0.06887995" tcW="0.2" tcP="0.1" tcPW="0.3" tcC="0.2" lenDim="1" widthSteps="8" heightOfs="0.1"/>
+    <mrg loop="1" skirtLen="1" skirtH="0.12" merge="1" mergeLen="180" lodPntLen="10" visDist="1000" visBehind="800"/>
+    <geom colN="4" colR="2" wsPm="4" lsPm="1" stBox="1.5 8.21408 38.590168" iDir="-1" iChk1="7"/>
+    <stats length="1086.8479" width="11.254687" height="43.161835" onTer="100" pipes="44.281464" bnkAvg="11.593856" bnkMax="52.842476"/>
+    <txt desc="Tiny moons with own gravity. No global gravity here."/>
+    <adv ice="Moons have spherical gravity fields. Size of field is by distance bigger than moon object size. This distance goes as parameter to field for linear fade. Field scale factor gives stronger or weaker gravity. Negative will push out."/>
+    <P pos="230.83382 300.72525 -182.80647" w="11.254688" onTer="0" a="0" ar="0" aT="2" col="0" mtr="-1"/>
+    <P pos="267.06744 300.1383 -172.12964" w="11.254688" onTer="0" a="0" ar="0" aT="2" col="0"/>
+    <P pos="303.56537 297.9583 -154.38434" w="11.254688" onTer="0" a="0" ar="13.700337" aT="2" col="0" chkR="1"/>
+    <P pos="359.51434 296.73837 -112.14553" w="11.254688" onTer="0" a="0" ar="33.686275" aT="2" col="0"/>
+    <P pos="389.43872 296.75977 -61.172062" w="11.254688" onTer="0" a="0" ar="52.8425" aT="2" col="0"/>
+    <P pos="386.4392 298.31284 1.9473816" w="11.254688" onTer="0" a="0" ar="45.18235" aT="2" col="0" chkR="1"/>
+    <P pos="352.9322 306.72845 68.783554" w="11.254688" onTer="0" a="0" ar="30.107578" aT="2" col="0"/>
+    <P pos="272.8155 325.77316 160.36284" w="11.254688" onTer="0" a="0" ar="1.7176915" aT="2" col="0" chkR="1"/>
+    <P pos="230.39235 324.5975 201.5907" w="11.254688" onTer="0" a="0" ar="0" aT="2" col="0" mtr="-1"/>
+    <P pos="202.9553 324.37225 216.44115" w="11.254688" onTer="0" a="0" ar="0" aT="2" col="0" mtr="-1"/>
+    <P pos="174.5423 325.88748 186.11226" w="11.254688" onTer="0" a="0" ar="-8.265108" aT="2" col="0"/>
+    <P pos="139.1958 313.15027 140.4265" w="11.254688" onTer="0" a="0" ar="0" aT="2" col="0" pipe="1" wall="-1"/>
+    <P pos="97.36438 298.04987 61.380013" w="11.254688" onTer="0" a="0" ar="0" aT="2" col="0" pipe="1" wall="-1" chkR="1"/>
+    <P pos="83.077515 285.52756 -53.276134" w="11.254688" onTer="0" a="0" ar="0" aT="2" col="0" pipe="1" wall="-1"/>
+    <P pos="126.79102 284.3645 -139.81764" w="11.254688" onTer="0" a="0" ar="0" aT="2" col="0" pipe="1" wall="-1"/>
+    <P pos="176.9988 289.2009 -168.49728" w="11.254688" onTer="0" a="0" ar="0" aT="2" col="0" pipe="1" chkR="1"/>
 </SplineRoad>
