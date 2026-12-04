@@ -3,12 +3,12 @@
     <dim tcMul="0.1" tcW="0.2" tcP="0.1" tcPW="0.3" tcC="0.2" lenDim="1" widthSteps="8" heightOfs="0.1"/>
     <mrg loop="1" skirtLen="1" skirtH="0.12" merge="1" mergeLen="180" lodPntLen="10" visDist="1000" visBehind="800"/>
     <geom colN="4" colR="2" wsPm="4" lsPm="1" stBox="1 7.133376 15.4215145" iDir="-1" iChk1="11"/>
-    <stats length="267.24802" width="10.331759" height="0.543622" onTer="0" pipes="0" bnkAvg="0.13328613" bnkMax="0.26326925"/>
+    <stats length="331.5148" width="10.33176" height="0.5483637" onTer="0" pipes="0" bnkAvg="0.16276287" bnkMax="0.26414725"/>
     <txt desc="Flat grassy terrain with game elements: Fields."/>
     <adv ice="Fields are areas: teleporters (red), force fields, speed up (blue), lift, anti-gravity (yellow), damping (green)."/>
-    <P pos="34.70474 0 2.5756402" w="10.331759" aT="2"/>
-    <P pos="36.227352 0 24.767029" w="10.331759" aT="2"/>
-    <P pos="43.384346 0 43.241135" w="10.331759" aT="2"/>
+    <P pos="-12.03918 0 -0.67187536" w="10.331759" aT="2"/>
+    <P pos="-14.437524 0 20.59275" w="10.331759" aT="2"/>
+    <P pos="28.108408 0 41.303223" w="10.331759" aT="2"/>
     <P pos="57.806713 0 51.491516" w="10.331759" aT="2" chkR="1.9321562"/>
     <P pos="78.11017 0 42.182037" w="10.331759" aT="2"/>
     <P pos="87.27457 0 29.165857" w="10.331759" aT="2"/>
