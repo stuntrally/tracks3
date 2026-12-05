@@ -3,7 +3,7 @@
     <dim tcMul="0.1" tcW="0.2" tcP="0.04263529" tcPW="0.3" tcC="0.2" lenDim="1" widthSteps="8" heightOfs="0.1"/>
     <mrg loop="1" skirtLen="1" skirtH="0.12" merge="1" mergeLen="829.22784" lodPntLen="20.467655" visDist="983.5622" visBehind="511.50336"/>
     <geom colN="4" colR="2" wsPm="4" lsPm="1" stBox="1.5 10.077392 43.90142" iDir="-1" iChk1="111"/>
-    <stats length="9749.16" width="23.95164" height="541.0876" onTer="100" pipes="91.20091" halfP="3.462812" bnkAvg="2.6455648" bnkMax="68.00045"/>
+    <stats length="9749.16" width="23.927507" height="541.0876" onTer="100" pipes="91.20091" halfP="3.462812" bnkAvg="2.6984553" bnkMax="68.00045"/>
     <txt desc="New invention for stunt rallying: tiny moons with artificial gravity. Each is different. Smaller size and less gravity need less speed to leave."/>
     <adv ice="Note: outside cameras don&apos;t work. Between moons there is no gravity, be on the outside curve of pipe to drive. Green moon has hills and jumps. Icy one has a small bridge. Tiniest metal moon has 2 roads, follow top guides. It also has a narrow exit bridge. Drive so in pipe (or flip vehicle) to approach straight onto next moon&apos;s surface, and not too fast."/>
     <P pos="181.45082 215.57372 -305.87585" w="21.50464" onTer="0" a="0" ar="0" aT="2" col="0" pipe="1" wall="-1" chkR="1"/>
@@ -63,8 +63,8 @@
     <P pos="31.49049 98.925026 188.544" w="21.50464" onTer="0" a="0" ar="-0" aT="2" col="0" pipe="1" wall="-1"/>
     <P pos="46.925987 140.56151 119.90437" w="21.50464" onTer="0" a="0" ar="-0" aT="2" col="0" pipe="1" wall="-1" chkR="1"/>
     <P pos="80.35806 170.01234 67.34688" w="21.50464" onTer="0" a="0" ar="0" aT="2" col="0" pipe="1" wall="-1"/>
-    <P pos="147.67752 183.0576 26.141857" w="21.50464" onTer="0" a="0" ar="0" aT="2" col="0" pipe="1" wall="-1" chkR="1"/>
-    <P pos="269.46786 195.55275 -28.683325" w="21.50464" onTer="0" a="0" ar="0" aT="2" col="0" pipe="1" wall="-1"/>
+    <P pos="147.67752 181.0538 26.141857" w="21.493078" onTer="0" a="0" ar="0" aT="2" col="0" pipe="1" wall="-1" chkR="1"/>
+    <P pos="269.46786 191.85323 -28.683325" w="21.50464" onTer="0" a="0" ar="0" aT="2" col="0" pipe="1" wall="-1"/>
     <P pos="358.49942 166.10442 -73.58544" w="21.50464" onTer="0" a="0" ar="0" aT="2" col="0" pipe="1" wall="-1" chkR="1"/>
     <P pos="395.00076 145.09918 -153.47372" w="21.50464" onTer="0" a="0" ar="0" aT="2" col="0" pipe="1" wall="-1"/>
     <P pos="390.76334 119.024864 -243.50262" w="21.50464" onTer="0" a="0" ar="0" aT="2" col="0" pipe="1" wall="-1"/>
@@ -99,9 +99,9 @@
     <P pos="204.98068 389.3527 -24.097872" w="25.651829" onTer="0" a="31.257723" ar="-12.316692" aT="2" col="0" pipe="1"/>
     <P pos="162.18294 340.95337 18.49429" w="30.739767" onTer="0" a="0" ar="-41.744877" aT="2" col="0" pipe="0.25071204" mtr="3" wall="-1" chkR="1.265524"/>
     <P pos="117.245346 337.06348 36.856754" w="30.739767" onTer="0" a="0" ar="-65.03304" aT="2" col="0" pipe="0.24775444" mtr="3" wall="-1"/>
-    <P pos="67.015656 352.51865 44.85918" w="30.739767" onTer="0" a="0" ar="-54.624187" aT="2" col="0" pipe="0.24479684" mtr="3" wall="-1"/>
-    <P pos="39.25227 382.4049 50.60393" w="28.293255" onTer="0" a="-34.245777" ar="-9.618962" aT="2" col="0" pipe="0.46867996" mtr="1" wall="-1"/>
-    <P pos="46.431217 432.355 45.74857" w="23.69548" onTer="0" a="0" ar="0" aT="2" col="0" pipe="1" mtr="1" wall="-1" chkR="1"/>
+    <P pos="67.015656 352.51865 44.85918" w="28.74334" onTer="0" a="0" ar="-60.045715" aT="2" col="0" pipe="0.24479684" mtr="3" wall="-1"/>
+    <P pos="39.25227 382.4049 50.60393" w="25.344656" onTer="0" a="-34.245777" ar="-11.3021965" aT="2" col="0" pipe="0.46867996" mtr="1" wall="-1"/>
+    <P pos="46.431217 432.355 45.74857" w="23.69548" onTer="0" a="3.2057996" ar="0.21270257" aT="2" col="0" pipe="1" mtr="1" wall="-1" chkR="1"/>
     <P pos="50.14046 457.46844 27.423363" w="22.68881" onTer="0" a="0" ar="0" aT="2" col="0" pipe="0.59638405" mtr="2" wall="-1"/>
     <P pos="67.42657 486.74167 -0.7113424" w="36.370434" onTer="0" a="0" ar="35.15238" aT="2" col="0" pipe="0.267152" mtr="2" wall="-1" chkR="1"/>
     <P pos="104.069695 490.44516 2.0909934" w="30.739767" onTer="0" a="-33.170216" ar="60.0306" aT="2" col="0" pipe="0.24331805" mtr="2" wall="-1"/>

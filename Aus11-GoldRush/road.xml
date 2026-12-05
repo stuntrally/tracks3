@@ -4,8 +4,8 @@
     <mrg loop="1" skirtLen="0.2" skirtH="0.09" merge="1" mergeLen="80" lodPntLen="10" visDist="1000" visBehind="800"/>
     <geom colN="4" colR="2" wsPm="4" lsPm="1" stBox="1 11.976 24.116" iDir="1" iChk1="105"/>
     <stats length="6361.748" width="10.466255" height="158.01814" onTer="6.9931827" pipes="0" bnkAvg="4.700225" bnkMax="48.33673"/>
-    <txt desc="A canyon like place with many river crossings, from old gold rush establisment. Near a beautiful 3 way split waterfall with also a drive under it."/>
-    <adv ice="A rough, bumpy road with few water passings and sharp, banked turns. Careful on wooden bridges, not great for cars. No modern tools were used to build this road."/>
+    <txt desc="A canyon like place with many river crossings, from old gold rush establisment. Near a beautiful 3 way split waterfall with also a drive under it and above."/>
+    <adv ice="A rough, bumpy road with few water passings and sharp, banked turns. Careful on wooden bridges, not great for cars."/>
     <P pos="129.82108 0 37.149395" w="8.600752" aT="2"/>
     <P pos="88.977684 0 25.256927" w="8.600752" aT="2" mtr="2" chkR="2.2656283"/>
     <P pos="45.60694 0 39.701256" w="8.600752" aT="2" mtr="2"/>
