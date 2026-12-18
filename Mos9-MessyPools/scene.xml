@@ -1,0 +1,133 @@
+<scene>
+    <ver num="3405" baseTrk="Mos2-Mouse" secEd="4966"/>
+    <car tires="0"/>
+    <start pos="64.514404 -8.384209 0.6" rot="-1.7881393e-07 3.4849057e-07 0.71381104 0.7003422" pos2="0 0 0" rot2="0 0 0 1"/>
+    <ror1 aA="0.1" lA="1.6" lD="1.6" lS="0.9" fg="0.86021507" wtr="0" yW="0" tr="1.6858089" gr="4"/>
+    <ror2 rtx="1" col="0" d="10" a="12" h="-0.45" wx="0.6" wy="1" v="10" sc="0.9" oy="0"/>
+    <sound ambient="" reverbs="JungleDense"/>
+    <sky material="sky/day_clouds_04_blue"/>
+    <fog color="0.591 0.329 0.997 1.000 0.000" color2="0.589 0.461 0.292 1.000 0.000" linStart="133.46843" linEnd="1904.4"/>
+    <fogH color="0.586 0.270 1.000 1.000 0.000" height="-300" dens="100" linStart="0" linEnd="400"/>
+    <light pitch="48" yaw="-35" ambient="0.184 0.147 0.637 0.000 0.000" diffuse="0.428 0.093 0.756 0.000 0.000" specular="0.000 0.000 0.899 0.000 0.000"/>
+    <wind ofs="0" amp="0.3" fq="0.4" yaw="0.2"/>
+    <fluids>
+        <fluid hq="2" name="water moss" pos="76.15718 -0.41839072 -122.22836" rot="0 0 0" size="116.96198 20 162.31247" tile="0.01 0.01"/>
+        <fluid hq="2" name="ice solid" pos="-49.59062 -0.17656064 -117.3341" rot="0 0 0" size="115.56926 20 166.1574" tile="0.01 0.01"/>
+        <fluid hq="1" name="mud white soft" pos="-57.614384 -0.21613277 136.11223" rot="0 0 0" size="120.74099 20 195.2734" tile="0.01 0.01"/>
+        <fluid hq="1" name="oil med" pos="75.38634 -0.10824224 134.90593" rot="0 0 0" size="118.36066 20 178.43997" tile="0.01 0.01"/>
+    </fluids>
+    <terrains>
+        <terrain ofsZ="1.05902" triangle="1.0815693" diff="1 1 1">
+            <texture on="1" file="moss_plants_d.jpg" fnorm="moss_plants_n.jpg" scale="10.114109" surf="GrassJungle" dust="0" dustS="0.2" mud="0.1" smoke="0" tclr="0.474 0.520 0.250 0.800 0.000" angMin="0" angMax="17.4364" angSm="7.20897" hMin="-300" hMax="300" hSm="20" nOn="0" noise="1" n_1="0" n2="1">
+                <noise frq0="31.4232" oct0="3" prs0="0.3" pow0="1.44312" frq1="60.004" oct1="3" prs1="0.363014" pow1="5.59549"/>
+            </texture>
+            <texture on="1" file="moss_ground_d.jpg" fnorm="grass_ground_n.jpg" scale="8.92415" surf="GrassJungle" dust="0" dustS="0.2" mud="0.1" smoke="0" tclr="0.333 0.350 0.200 0.800 0.000" angMin="17.3684" angMax="29.2105" angSm="11.2211" hMin="-300" hMax="300" hSm="20" nOn="0" noise="1" n_1="0" n2="0">
+                <noise frq0="26.4215" oct0="3" prs0="0.3" pow0="4.20143" frq1="31.5" oct1="3" prs1="0.4" pow1="1.2"/>
+            </texture>
+            <texture on="1" file="mntn_green_d.jpg" fnorm="mntn_green_n.jpg" scale="32" surf="Rocks" dust="0" dustS="0.2" mud="1" smoke="0" tclr="0.000 0.000 0.320 1.000 0.000" angMin="35.0489" angMax="90" angSm="9.10456" hMin="-300" hMax="300" hSm="20" nOn="0" triplanar="1" noise="0.0964913" n_1="1" n2="0">
+                <noise frq0="30.2" oct0="3" prs0="0.3" pow0="1.5" frq1="34.5" oct1="3" prs1="0.4" pow1="1.2"/>
+            </texture>
+            <texture on="0" file="" fnorm="" scale="10.4853" surf="Default" dust="0" dustS="0.2" mud="1" smoke="0" tclr="0.167 1.000 0.200 1.000 0.000" angMin="0" angMax="90" angSm="20" hMin="-193.421" hMax="-19.7368" hSm="10.9649" nOn="0" noise="0.149123" n_1="0" n2="0">
+                <noise frq0="34.2" oct0="3" prs0="0.3" pow0="1.5" frq1="37.5" oct1="3" prs1="0.4" pow1="1.2"/>
+            </texture>
+            <texture on="0" file="" fnorm="" scale="4.5" surf="Default" dust="0" dustS="0.2" mud="1" smoke="0" tclr="0.167 1.000 0.200 1.000 0.000" angMin="0" angMax="90" angSm="20" hMin="-300" hMax="300" hSm="20" nOn="0" noise="1" n_1="0" n2="0">
+                <noise frq0="38.2" oct0="3" prs0="0.3" pow0="1.5" frq1="40.5" oct1="3" prs1="0.4" pow1="1.2"/>
+            </texture>
+            <texture on="0" file="" fnorm="" scale="4.5" surf="Default" dust="0" dustS="0.2" mud="1" smoke="0" tclr="0.167 1.000 0.200 1.000 0.000" angMin="0" angMax="90" angSm="20" hMin="-300" hMax="300" hSm="20" nOn="0" noise="1" n_1="0" n2="0">
+                <noise frq0="42.2" oct0="3" prs0="0.3" pow0="1.5" frq1="43.5" oct1="3" prs1="0.4" pow1="1.2"/>
+            </texture>
+            <texture road="1" surf="roadJungleWet" dust="0" dustS="0.2" mud="0" smoke="0" tclr="0.433 0.526 0.190 0.800 0.000"/>
+            <texture road="2" surf="Default" dust="0" dustS="0.2" mud="0" smoke="0" tclr="0.160 0.500 0.200 0.700 0.000"/>
+            <texture road="3" surf="Default" dust="0" dustS="0.2" mud="0" smoke="0" tclr="0.160 0.500 0.200 0.700 0.000"/>
+            <texture road="4" surf="Default" dust="0" dustS="0.2" mud="0" smoke="0" tclr="0.160 0.500 0.200 0.700 0.000"/>
+            <par dust="Dust" mud="Mud" smoke="Smoke" flMud="FluidMudWhite" flMudSoft="FluidMudWhite"/>
+        </terrain>
+        <terrain ofsZ="0" triangle="9.769644" diff="1 1 1" horiz="1" veget="0.10294118">
+            <texture on="1" file="moss_plants_d.jpg" fnorm="moss_plants_n.jpg" scale="16.714005" surf="GrassJungle" dust="0" dustS="0.2" mud="0.1" smoke="0" tclr="0.474 0.520 0.250 0.800 0.000" angMin="0" angMax="17.4364" angSm="7.20897" hMin="-300" hMax="900" hSm="20" nOn="0" noise="1" n_1="0" n2="1">
+                <noise frq0="7.789007" oct0="3" prs0="0.3" pow0="1.6977656" frq1="10.698191" oct1="3" prs1="0.363014" pow1="4.820572"/>
+            </texture>
+            <texture on="1" file="moss_ground_d.jpg" fnorm="grass_ground_n.jpg" scale="45.685177" surf="GrassJungle" dust="0" dustS="0.2" mud="0.1" smoke="0" tclr="0.333 0.350 0.200 0.800 0.000" angMin="17.3684" angMax="29.2105" angSm="11.2211" hMin="-300" hMax="900" hSm="20" nOn="0" noise="1" n_1="0" n2="0">
+                <noise frq0="5.3688087" oct0="4" prs0="0.46235952" pow0="2.32922" frq1="19.36213" oct1="3" prs1="0.4" pow1="1.2"/>
+            </texture>
+            <texture on="1" file="mntn_gray_d.jpg" fnorm="mntn_dark_n.jpg" scale="122" surf="Rocks" dust="0" dustS="0.2" mud="0.8" smoke="0" tclr="0.167 0.222 0.180 0.700 0.000" angMin="35.0489" angMax="90" angSm="9.10456" hMin="-300" hMax="900" hSm="20" nOn="0" triplanar="1" noise="0.0964913" n_1="1" n2="0">
+                <noise frq0="14.71769" oct0="3" prs0="0.3" pow0="1.5" frq1="34.5" oct1="3" prs1="0.4" pow1="1.2"/>
+            </texture>
+            <texture on="0" file="" fnorm="" scale="10.4853" surf="Default" dust="0" dustS="0.2" mud="1" smoke="0" tclr="0.167 1.000 0.200 1.000 0.000" angMin="0" angMax="90" angSm="20" hMin="-193.421" hMax="-19.7368" hSm="10.9649" nOn="0" noise="0.149123" n_1="0" n2="0">
+                <noise frq0="34.2" oct0="3" prs0="0.3" pow0="1.5" frq1="37.5" oct1="3" prs1="0.4" pow1="1.2"/>
+            </texture>
+            <texture on="0" file="" fnorm="" scale="4.5" surf="Default" dust="0" dustS="0.2" mud="1" smoke="0" tclr="0.167 1.000 0.200 1.000 0.000" angMin="0" angMax="90" angSm="20" hMin="-300" hMax="300" hSm="20" nOn="0" noise="1" n_1="0" n2="0">
+                <noise frq0="38.2" oct0="3" prs0="0.3" pow0="1.5" frq1="40.5" oct1="3" prs1="0.4" pow1="1.2"/>
+            </texture>
+            <texture on="0" file="" fnorm="" scale="4.5" surf="Default" dust="0" dustS="0.2" mud="1" smoke="0" tclr="0.167 1.000 0.200 1.000 0.000" angMin="0" angMax="90" angSm="20" hMin="-300" hMax="300" hSm="20" nOn="0" noise="1" n_1="0" n2="0">
+                <noise frq0="42.2" oct0="3" prs0="0.3" pow0="1.5" frq1="43.5" oct1="3" prs1="0.4" pow1="1.2"/>
+            </texture>
+            <texture road="1" surf="roadJungleWet" dust="0" dustS="0.2" mud="0" smoke="0" tclr="0.433 0.526 0.190 0.800 0.000"/>
+            <texture road="2" surf="Default" dust="0" dustS="0.2" mud="0" smoke="0" tclr="0.160 0.500 0.200 0.700 0.000"/>
+            <texture road="3" surf="Default" dust="0" dustS="0.2" mud="0" smoke="0" tclr="0.160 0.500 0.200 0.700 0.000"/>
+            <texture road="4" surf="Default" dust="0" dustS="0.2" mud="0" smoke="0" tclr="0.160 0.500 0.200 0.700 0.000"/>
+            <par dust="Dust" mud="Mud" smoke="Smoke" flMud="FluidMudWhite" flMudSoft="FluidMudWhite"/>
+        </terrain>
+    </terrains>
+    <veget densGrass="0.333" densTrees2="1.6487253" grDensSmooth="6" trRdDist="1">
+        <grass on="1" mtr="grass3o" dens="0.25" chan="0" minSx="0.7" maxSx="1.97083" minSy="0.7" maxSy="2.03793"/>
+        <grass on="1" mtr="grass4v" dens="0.01" chan="0" minSx="1.2" maxSx="3.2" minSy="1.2" maxSy="3.2"/>
+        <grass on="1" mtr="grass5" dens="0.05" chan="0" minSx="1.7" maxSx="2.2" minSy="1.7" maxSy="2.2"/>
+        <grass on="1" mtr="grass10" dens="0.1" chan="0" minSx="1.7" maxSx="2.2" minSy="1.7" maxSy="2.2"/>
+        <grass on="1" mtr="grass15o" dens="0.0728228" chan="0" minSx="1.40612" maxSx="1.8886" minSy="1.49082" maxSy="2.02105"/>
+        <grass on="0" mtr="grassJungle" dens="0.1" chan="0" minSx="0.6" maxSx="0.85" minSy="0.6" maxSy="0.9"/>
+        <grass on="0" mtr="grassJungle" dens="0.1" chan="0" minSx="1.2" maxSx="1.6" minSy="1.2" maxSy="1.6"/>
+        <grass on="0" mtr="grassJungle" dens="0.1" chan="0" minSx="1.2" maxSx="1.6" minSy="1.2" maxSy="1.6"/>
+        <grass on="0" mtr="grassJungle" dens="0.1" chan="0" minSx="1.2" maxSx="1.6" minSy="1.2" maxSy="1.6"/>
+        <gchan amin="0" amax="20" asm="20" hmin="0" hmax="20" hsm="0.8193509" ns="0" frq="25" oct="3" prs="0.3" pow="1.2" rd="0"/>
+        <gchan amin="0" amax="30" asm="20" hmin="-100" hmax="100" hsm="20" ns="0" frq="31" oct="3" prs="0.3" pow="1.2" rd="0"/>
+        <gchan amin="0" amax="30" asm="20" hmin="-100" hmax="100" hsm="20" ns="0" frq="37" oct="3" prs="0.3" pow="1.2" rd="0"/>
+        <gchan amin="0" amax="30" asm="20" hmin="-100" hmax="100" hsm="20" ns="0" frq="43" oct="3" prs="0.3" pow="1.2" rd="0"/>
+        <layer on="0" name="rock09tallHarshWh.mesh" dens="0.0646013" minScale="0.7" maxScale="1.2" ofsY="0" addTrRdDist="2" maxRdist="100" maxTerAng="34" minTerH="-0.9599991" maxTerH="50" maxDepth="1"/>
+        <layer on="1" name="plant_tropical.mesh" dens="0.1024" minScale="1.1710197" maxScale="1.484713" ofsY="0" addTrRdDist="0" maxRdist="7" maxTerAng="30.555044" minTerH="-0.9599991" maxTerH="9" maxDepth="0"/>
+        <layer on="1" name="jungle1_wide.mesh" dens="0.044380445" minScale="0.85" maxScale="1.15" ofsY="0" addTrRdDist="1" maxRdist="20" maxTerAng="33.26976" minTerH="0" maxTerH="11.2" maxDepth="0"/>
+        <layer on="1" name="jungle2_wide.mesh" dens="0.05506844" minScale="0.85" maxScale="1.15" ofsY="0" addTrRdDist="1" maxRdist="20" maxTerAng="35.796642" minTerH="0" maxTerH="11.2" maxDepth="0"/>
+        <layer on="1" name="jungle3_tall.mesh" dens="0.064177774" minScale="0.89312124" maxScale="1.2210976" ofsY="0" addTrRdDist="4" maxRdist="20" maxTerAng="36.1" minTerH="-3.6800003" maxTerH="9.599999" maxDepth="0"/>
+        <layer on="1" name="tropic_peacock.mesh" dens="0.037377775" minScale="1.0225796" maxScale="1.3956547" ofsY="0" addTrRdDist="0" maxRdist="8" maxTerAng="42.436" minTerH="-0.9599991" maxTerH="20.960001" maxDepth="0"/>
+        <layer on="1" name="fern2.mesh" dens="0.1" minScale="0.18" maxScale="0.32" ofsY="0" addTrRdDist="0" maxRdist="8" maxTerAng="29.12" minTerH="-0.9599991" maxTerH="20.960001" maxDepth="0.34848002"/>
+        <layer on="1" name="tropic_leaves.mesh" dens="0.1" minScale="1.21" maxScale="1.89" ofsY="0" addTrRdDist="0" maxRdist="8" maxTerAng="31.683996" minTerH="-0.9599991" maxTerH="20.960001" maxDepth="0.3995022"/>
+        <layer on="1" name="blueberry.mesh" dens="0.1" minScale="1.2" maxScale="1.8" ofsY="0" addTrRdDist="0" maxRdist="8" maxTerAng="44.774563" minTerH="-0.9599991" maxTerH="27.04" maxDepth="0.51199996"/>
+        <layer on="0" name="bush_grass2.mesh" dens="0.1" minScale="1.4" maxScale="1.8" ofsY="0" addTrRdDist="0" maxRdist="8" maxTerAng="40" minTerH="-0.9599991" maxTerH="22.88" maxDepth="0.16928001"/>
+        <layer on="1" name="bushes1.mesh" dens="0.1" minScale="1.2" maxScale="1.8" ofsY="0" addTrRdDist="0" maxRdist="8" maxTerAng="40" minTerH="-0.9599991" maxTerH="27.04" maxDepth="0.8000001"/>
+        <layer on="1" name="bush04.mesh" dens="0.1" minScale="1.8" maxScale="2.3" ofsY="0" addTrRdDist="0" maxRdist="8" maxTerAng="40" minTerH="-0.9599991" maxTerH="27.04" maxDepth="0.76831996"/>
+        <layer on="0" name="bush14tall_spots.mesh" dens="0.1" minScale="1.8" maxScale="2.3" ofsY="0" addTrRdDist="0" maxRdist="10" maxTerAng="40" minTerH="-0.9599991" maxTerH="27.519999" maxDepth="0.76831996"/>
+        <layer on="1" name="rock41grayWh.mesh" dens="0.07544178" minScale="0.7" maxScale="1.2" ofsY="0" addTrRdDist="4" maxRdist="12" maxTerAng="34" minTerH="-0.9599991" maxTerH="27.519999" maxDepth="0"/>
+        <layer on="1" name="rock26grayBlue.mesh" dens="0.064177774" minScale="0.7" maxScale="1.2" ofsY="0" addTrRdDist="4" maxRdist="12" maxTerAng="34" minTerH="-0.9599991" maxTerH="100" maxDepth="0"/>
+        <layer on="0" name="rock37brGr1tall.mesh" dens="0.069696" minScale="0.7" maxScale="1.2" ofsY="0" addTrRdDist="4" maxRdist="20" maxTerAng="34" minTerH="-0.9599991" maxTerH="24.8" maxDepth="0"/>
+        <layer on="1" name="rock17black2wh.mesh" dens="0.040000003" minScale="0.7" maxScale="1.2" ofsY="0" addTrRdDist="4" maxRdist="20" maxTerAng="34" minTerH="-100" maxTerH="100" maxDepth="0"/>
+        <layer on="0" name="rock20liGrayTall.mesh" dens="0.010816" minScale="0.7" maxScale="1.2" ofsY="0" addTrRdDist="4" maxRdist="20" maxTerAng="34" minTerH="-100" maxTerH="100" maxDepth="0"/>
+        <layer on="0" name="" dens="0.1" minScale="0.1" maxScale="0.25" ofsY="0" addTrRdDist="4" maxRdist="20" maxTerAng="50" minTerH="-100" maxTerH="100" maxDepth="5"/>
+        <layer on="0"/>
+        <layer on="0"/>
+        <layer on="0"/>
+        <layer on="0"/>
+        <layer on="0"/>
+        <layer on="0"/>
+    </veget>
+    <cam pos="11.323772 68.73754 -235.32854" dir="-0.024292013 -0.28028503 0.9596096"/>
+    <objects>
+        <o name="big_tire" pos="30.432001 135.74391 0.3351382" rot="-0.013474945 0.99941295 -0.0021892989 -0.03142319"/>
+        <o name="big_tire" pos="30.098942 151.27974 0.42168" rot="-5.459014e-05 0.9996954 0.0075303316 -0.02350134"/>
+        <o name="big_tire" pos="-1.071823 134.51176 0.37463832" rot="-0.0011730875 0.99998444 -0.0013139767 0.005292514"/>
+        <o name="big_tire" pos="-0.13514082 150.41374 0.38722393" rot="-0.0067038615 0.99997514 0.0004729476 0.002118319"/>
+        <o name="plastic_big" pos="14.951015 137.33302 0.41322297" rot="0.0010989133 0.9999263 0.012088536 -1.2912072e-05"/>
+        <o name="plastic_big" pos="-60.51268 40.988472 0.5802188" rot="0.0050600143 0.9976149 -0.021269845 -0.06547075"/>
+        <o name="plastic_big" pos="-44.905712 41.61626 0.39826852" rot="-0.01622719 0.99986255 -0.0030766327 0.0014392079"/>
+        <o name="plastic_big" pos="-45.623478 -40.852734 0.4106713" rot="-0.012797702 0.99990433 -0.002268306 0.0047349976"/>
+        <o name="plastic_big" pos="-63.090458 -42.86057 0.40172952" rot="2.1451e-05 1 0.00023543129 -0.0001087758"/>
+        <o name="plastic_big" pos="-59.96544 -1.33644 0.54713815" rot="-0.011989361 0.99815285 0.0035860157 -0.059449133"/>
+        <o name="plastic_big_hvy" pos="0.6790371 -149.2766 0.69058406" rot="0 -1 0 0"/>
+        <o name="plastic_big_hvy" pos="-0.33460712 -133.46707 0.77063096" rot="0 -1 0 0"/>
+        <o name="plastic_big_hvy" pos="22.997189 -132.94809 0.7749057" rot="0 -1 0 0"/>
+        <o name="plastic_big_hvy" pos="22.80942 -151.70389 0.76257724" rot="0 -1 0 0"/>
+        <o name="plastic_big_hvy" pos="57.996567 -51.753975 0.85315406" rot="0 -1 0 0"/>
+        <o name="plastic_big_hvy" pos="71.791466 46.005634 0.7651315" rot="0 -1 0 0"/>
+    </objects>
+    <emitters/>
+    <collectible/>
+    <fields/>
+</scene>

@@ -1,0 +1,21 @@
+<SplineRoad>
+    <mtr type="0" road="roadSandMarblePink" pipe="pipeGlassCrystal2Pink" road2="roadSandMarble" pipe2="pipeGlassRed" road3="roadCrystalPink" pipe3="pipeAsphalt" road4="roadMagicMirrorPink" pipe4="pipeMetalBlue" wall="roadMagicMirror" pipeW="pipe_wall_Winter" col="roadMagicMirrorPink"/>
+    <dim tcMul="0.0543503" tcW="0.2" tcP="0.1" tcPW="0.3" tcC="0.2" lenDim="2" widthSteps="5" heightOfs="0.06"/>
+    <mrg loop="1" skirtLen="0.3" skirtH="0.06" merge="1" mergeLen="1014.28" lodPntLen="50.4035" visDist="1100" visBehind="600"/>
+    <geom colN="6" colR="2" wsPm="4" lsPm="1" stBox="1 5 23.152332" iDir="-1" iChk1="8"/>
+    <stats length="542.0294" width="14.259923" height="5.1592665" onTer="0" pipes="0" bnkAvg="2.4061868" bnkMax="9.482532"/>
+    <txt desc="Very short, triangle shaped road. In pink-red marble crystal scenery. Rich with fluids."/>
+    <adv ice="Sharp turns inside fluids: white mud, ice and pink jelly. Best to slow down and turn early before entering."/>
+    <P pos="60.412903 0 -105.96134" w="12.40623" aT="2" mtr="2" chkR="2.33478"/>
+    <P pos="61.62253 0 -58.588737" w="14.138708" aT="2" mtr="2"/>
+    <P pos="61.529346 0 -12.327751" w="14.805284" aT="2" mtr="3"/>
+    <P pos="62.510845 0 38.69949" w="14.805284" aT="2" mtr="3"/>
+    <P pos="58.55994 0 89.824196" w="14.805284" aT="2" mtr="3" chkR="2.26782"/>
+    <P pos="20.905659 0 65.2356" w="14.805284" aT="2" mtr="3"/>
+    <P pos="-11.883468 0 40.326694" w="14.805284" aT="2" mtr="3"/>
+    <P pos="-43.514015 0 19.378267" w="14.805284" aT="2"/>
+    <P pos="-78.6503 0 -11.535684" w="14.805284" aT="2" chkR="2.20146"/>
+    <P pos="-44.350086 0 -41.726162" w="14.805284" aT="2"/>
+    <P pos="-14.290797 0 -62.946247" w="14.805284" aT="2" mtr="2"/>
+    <P pos="18.807001 0 -87.168236" w="11.612372" aT="2" mtr="-1"/>
+</SplineRoad>

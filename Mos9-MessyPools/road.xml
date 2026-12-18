@@ -1,0 +1,31 @@
+<SplineRoad>
+    <mtr type="0" road="roadMossWet" pipe="pipeAsphalt"/>
+    <dim tcMul="0.06" tcW="0.2" tcP="0.1" tcPW="0.3" tcC="0.2" lenDim="2" widthSteps="6" heightOfs="0.06"/>
+    <mrg loop="1" skirtLen="1" skirtH="0.12" merge="1" mergeLen="80" lodPntLen="10" visDist="1000" visBehind="800"/>
+    <geom colN="4" colR="2" wsPm="4" lsPm="1" stBox="1 5 25.553204" iDir="-1" iChk1="8"/>
+    <stats length="783.56616" width="10.20108" height="3.5647342" onTer="0" pipes="0" bnkAvg="0.44668648" bnkMax="6.059129"/>
+    <txt desc="Short road between four pools. In mossy jungle gardens near mountains."/>
+    <adv ice="Easy, bumpy water, ice, white mud, and lastly slow down into most slippery oil. Exits from pools are narrow, few objects nearby."/>
+    <P pos="-53.003815 0 -55.179676" w="10.201079" aT="2" chkR="1.9346799"/>
+    <P pos="-52.932995 0 -99.81896" w="10.201079" aT="2"/>
+    <P pos="-50.541336 0 -136.66501" w="10.201079" aT="2"/>
+    <P pos="-23.914028 0 -141.87973" w="10.201079" aT="2"/>
+    <P pos="5.2918334 0 -142.58813" w="10.201079" aT="2" chkR="2.1347039"/>
+    <P pos="38.269684 0 -142.90547" w="10.201079" aT="2"/>
+    <P pos="61.44479 0 -140.23257" w="10.201079" aT="2"/>
+    <P pos="64.310295 0 -114.12513" w="10.201079" aT="2"/>
+    <P pos="64.05082 0 -76.830124" w="10.201079" aT="2" chkR="2.1931398"/>
+    <P pos="64.52021 0 -34.429024" w="10.201079" aT="2"/>
+    <P pos="64.63751 0 14.925557" w="10.201079" aT="2"/>
+    <P pos="64.194115 0 53.99236" w="10.201079" aT="2"/>
+    <P pos="64.555695 0 96.70859" w="10.201079" aT="2" chkR="2.2661602"/>
+    <P pos="61.5282 0 137.74619" w="10.201079" aT="2"/>
+    <P pos="36.140106 0 142.7772" w="10.201079" aT="2"/>
+    <P pos="5.674992 0 142.52759" w="10.201079" aT="2" chkR="2.0038238"/>
+    <P pos="-23.787323 0 141.99434" w="10.201079" aT="2"/>
+    <P pos="-48.904026 0 139.33208" w="10.201079" aT="2"/>
+    <P pos="-53.73944 0 115.409386" w="10.201079" aT="2"/>
+    <P pos="-53.345478 0 81.02299" w="10.201079" aT="2" chkR="2.13412"/>
+    <P pos="-53.69561 0 46.936016" w="10.201079" aT="2"/>
+    <P pos="-53.40978 0 -6.6270485" w="10.201079" aT="2"/>
+</SplineRoad>

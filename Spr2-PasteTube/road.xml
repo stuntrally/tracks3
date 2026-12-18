@@ -1,0 +1,33 @@
+<SplineRoad>
+    <mtr type="0" road="roadSpring" pipe="pipeAsphalt" road2="roadSpring2" road3="roadMoss2" road4="roadStone" wall="pipe_wall_spring" col="road_col_spring"/>
+    <dim tcMul="0.051596124" tcW="0.200628" tcP="0.1" tcPW="0.3" tcC="0.2" lenDim="2" widthSteps="16" heightOfs="0.06"/>
+    <mrg loop="1" skirtLen="1" skirtH="0.12" merge="1" mergeLen="80" lodPntLen="10" visDist="1000" visBehind="800"/>
+    <geom colN="4" colR="2" wsPm="4" lsPm="1" stBox="1 5 51.27813" iDir="-1" iChk1="14"/>
+    <stats length="442.85428" width="77.973785" height="8.131599" onTer="0" pipes="0" bnkAvg="0.274182" bnkMax="3.1528912"/>
+    <txt desc="Ultra short track, in shape of a tooth paste tube. Inside a nice spring meadow land."/>
+    <adv ice="Quite wide road, passing between ice, water and jelly. Slow down or avoid bumps. Ends with split to teleports back to start. Many loose objects."/>
+    <P pos="-53.63762 0 -83.023895" w="18.874634" aT="2"/>
+    <P pos="-54.371193 0 -99.8603" w="27.086588" aT="2" mtr="1"/>
+    <P pos="-53.622395 0 -123.45425" w="26.980453" aT="2" mtr="1"/>
+    <P pos="-49.043648 0 -146.74626" w="32.10142" aT="2" mtr="2"/>
+    <P pos="-32.10225 0 -162.45654" w="33.493946" aT="2" mtr="1"/>
+    <P pos="-11.528113 0 -169.20825" w="33.50837" aT="2" mtr="1"/>
+    <P pos="5.9981728 0 -164.46361" w="32.407726" aT="2" mtr="2"/>
+    <P pos="22.770695 0 -150.81395" w="47.100273" aT="2" mtr="1"/>
+    <P pos="29.080772 0 -128.90065" w="46.260273" aT="2" mtr="1" chkR="1.5321882"/>
+    <P pos="29.080935 0 -106.4341" w="85.50961" aT="2"/>
+    <P pos="29.324646 0 -83.36684" w="89.75814" aT="2"/>
+    <P pos="28.503633 0 -48.204052" w="86.568436" aT="2"/>
+    <P pos="29.090126 0 -19.827824" w="85.007454" aT="2" mtr="1"/>
+    <P pos="28.875935 0 8.30341" w="84.070984" aT="2" mtr="1"/>
+    <P pos="27.863466 0 40.475395" w="83.52232" aT="2" mtr="2" chkR="1.129732"/>
+    <P pos="26.901297 0 73.50502" w="82.950676" aT="2" mtr="2"/>
+    <P pos="26.4969 0 112.878395" w="31.874098" aT="2" mtr="3"/>
+    <P pos="26.65917 0 126.58792" w="37.2411" aT="2" mtr="3"/>
+    <P pos="26.31605 0 140.9924" w="38.370712" aT="2" mtr="3" not="1"/>
+    <P pos="26.371637 0 148.21414" w="38.635372" aT="2" mtr="-1" not="1"/>
+    <P pos="26.17043 0 159.18561" w="37.082756" aT="2" mtr="-1" not="1"/>
+    <P pos="-18.410675 0 152.85902" w="27.368408" aT="2" mtr="-1" not="1"/>
+    <P pos="-44.946598 0 62.83823" w="22.001127" aT="2" mtr="-1" not="1"/>
+    <P pos="-52.906067 0 -58.86571" w="19.58918" aT="2" mtr="-1" not="1"/>
+</SplineRoad>

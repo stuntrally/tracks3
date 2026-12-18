@@ -1,0 +1,117 @@
+<scene>
+    <ver num="3405" baseTrk="Mar3-Plateaus" secEd="3207"/>
+    <car tires="0" road1mtr="0"/>
+    <start pos="-9.951841 64.90267 0.8297571" rot="4.7683716e-07 -4.892313e-07 0.952725 -0.3038481" pos2="0 0 0" rot2="0 0 0 1"/>
+    <ror1 aA="0.1" lA="1.6" lD="1.6" lS="0.9" fg="1" wtr="0" yW="-6.8817215" tr="1" gr="4"/>
+    <ror2 rtx="1" col="0" d="10" a="12" h="-0.45" wx="0.6" wy="1" v="8" sc="0.9" oy="0"/>
+    <sound ambient="" reverbs="Forest"/>
+    <sky material="sky/evening_02" rainName="CrystalSnowStormFine" rainEmit="12" skyYaw="-8.42552"/>
+    <fog color="0.035 0.721 0.732 0.999 0.000" color2="0.562 0.924 0.392 0.930 0.000" linStart="25.599998" linEnd="179.77599"/>
+    <fogH color="0.913 0.322 0.725 0.655 0.000" height="-117.241" dens="18.1382" linStart="16.0761" linEnd="139.781"/>
+    <light pitch="13" yaw="2" ambient="0.643 0.316 0.625 0.000 0.000" diffuse="0.171 0.182 1.137 0.000 0.000" specular="0.754 0.767 0.255 0.000 0.000"/>
+    <wind ofs="0" amp="0.3" fq="0.4" yaw="0.2"/>
+    <fluids>
+        <fluid hq="1" name="mud white soft" pos="-87.78058 -0.11960059 -13.55215" rot="0 0 0" size="114.21642 20 119.894684" tile="0.01 0.01"/>
+        <fluid hq="2" name="ice blue" pos="80.971756 -0.07192314 108.70522" rot="0 0 0" size="124.41335 20 156.75757" tile="0.01 0.01"/>
+        <fluid hq="2" name="pink jelly" pos="60.146317 -0.115788475 -109.243164" rot="0 0 0" size="102.05103 20 110.93904" tile="0.01 0.01"/>
+        <fluid hq="1" name="water marble" pos="-12.349266 -0.07826675 48.39371" rot="0 0 0" size="61.450417 20 64.94181" tile="0.01 0.01"/>
+        <fluid hq="1" name="oil med" pos="63.474117 -0.06302997 -13.321159" rot="0 0 0" size="69.69044 20 80.450294" tile="0.01 0.01"/>
+    </fluids>
+    <terrains>
+        <terrain ofsZ="1.3694" triangle="1.1967229" diff="1 1 1">
+            <texture on="1" file="mntn_marble_pink_d.jpg" fnorm="mntn_marble_n.jpg" scale="26.04" surf="Rocks" dust="0" dustS="0.2" mud="0" smoke="0" tclr="0.000 0.500 0.400 0.500 0.000" angMin="19.05" angMax="90" angSm="4.88084" hMin="4.10156" hMax="39.974" hSm="3.24" nOn="0" triplanar="1" noise="0.49026" n_1="0.522727" n2="0.649351">
+                <noise frq0="13.4272" oct0="5" prs0="0.7" pow0="1.70314" frq1="34.5" oct1="3" prs1="0.4" pow1="1.2"/>
+            </texture>
+            <texture on="1" file="mntn_marble_white_d.jpg" fnorm="mntn_marble_n.jpg" scale="26.04" surf="Rocks" dust="0" dustS="0.2" mud="0" smoke="0" tclr="0.000 0.000 0.300 0.500 0.000" angMin="0" angMax="64.65" angSm="12.1603" hMin="24.8698" hMax="41.8619" hSm="3.12111" nOn="0" noise="0.230519" n_1="0.0974026" n2="0">
+                <noise frq0="24.8408" oct0="3" prs0="0.3" pow0="4.20143" frq1="31.5" oct1="3" prs1="0.4" pow1="1.2"/>
+            </texture>
+            <texture on="1" file="mntn_marble_pink2_d.jpg" fnorm="mntn_marble2_n.jpg" scale="26.04" surf="Rocks" dust="0" dustS="0.2" mud="0" smoke="0" tclr="0.000 0.500 0.400 0.500 0.000" angMin="24" angMax="90" angSm="15.1999" hMin="-158.268" hMax="381.706" hSm="17.2613" nOn="0" triplanar="1" noise="0.464286" n_1="0.285714" n2="0.330986">
+                <noise frq0="10.4496" oct0="3" prs0="0.3" pow0="2.50265" frq1="22.9755" oct1="3" prs1="0.4" pow1="1.2"/>
+            </texture>
+            <texture on="1" file="marble_ground2_d.jpg" fnorm="marble_ground_n.jpg" scale="26.04" surf="DesertFast" dust="0" dustS="0.2" mud="0" smoke="0" tclr="0.000 0.500 0.400 0.500 0.000" angMin="0" angMax="27" angSm="6.75549" hMin="-118.62" hMax="100" hSm="9.81778" nOn="0" noise="1" n_1="1" n2="0">
+                <noise frq0="6.02396" oct0="3" prs0="0.404317" pow0="1.1693" frq1="31.8469" oct1="3" prs1="0.363014" pow1="4.97445"/>
+            </texture>
+            <texture on="0" file="" fnorm="" scale="4.5" surf="Default" dust="0" dustS="0.2" mud="1" smoke="0" tclr="0.167 1.000 0.200 1.000 0.000" angMin="0" angMax="90" angSm="20" hMin="-300" hMax="300" hSm="20" nOn="0" noise="1" n_1="0" n2="0">
+                <noise frq0="38.2" oct0="3" prs0="0.3" pow0="1.5" frq1="40.5" oct1="3" prs1="0.4" pow1="1.2"/>
+            </texture>
+            <texture on="0" file="" fnorm="" scale="4.5" surf="Default" dust="0" dustS="0.2" mud="1" smoke="0" tclr="0.167 1.000 0.200 1.000 0.000" angMin="0" angMax="90" angSm="20" hMin="-300" hMax="300" hSm="20" nOn="0" noise="1" n_1="0" n2="0">
+                <noise frq0="42.2" oct0="3" prs0="0.3" pow0="1.5" frq1="43.5" oct1="3" prs1="0.4" pow1="1.2"/>
+            </texture>
+            <texture road="1" surf="roadGravel" dust="0" dustS="0.2" mud="0" smoke="0" tclr="0.917 0.133 0.750 0.600 0.000"/>
+            <texture road="2" surf="roadGravel" dust="0" dustS="0.2" mud="0" smoke="0" tclr="0.000 0.000 0.700 0.600 0.000"/>
+            <texture road="3" surf="roadDesert" dust="0" dustS="0" mud="0" smoke="0" tclr="0.917 0.667 0.300 0.400 0.000"/>
+            <texture road="4" surf="roadGravel" dust="0" dustS="0.2" mud="0" smoke="0" tclr="0.000 0.500 0.400 0.500 0.000"/>
+            <par dust="Dust" mud="Mud" smoke="Smoke" flMud="FluidMudWhite" flMudSoft="FluidMudWhite"/>
+        </terrain>
+        <terrain ofsZ="0" triangle="3.3381362" diff="1 1 1" horiz="1" veget="0.1004902">
+            <texture on="1" file="mntn_marble_pink_d.jpg" fnorm="mntn_marble_n.jpg" scale="26.04" surf="Rocks" dust="0" dustS="0.2" mud="0" smoke="0" tclr="0.000 0.500 0.400 0.500 0.000" angMin="19.05" angMax="90" angSm="4.88084" hMin="4.10156" hMax="39.974" hSm="3.24" nOn="0" triplanar="1" noise="0.49026" n_1="0.522727" n2="0.649351">
+                <noise frq0="13.4272" oct0="5" prs0="0.7" pow0="1.70314" frq1="34.5" oct1="3" prs1="0.4" pow1="1.2"/>
+            </texture>
+            <texture on="1" file="mntn_marble_white_d.jpg" fnorm="mntn_marble_n.jpg" scale="26.04" surf="Rocks" dust="0" dustS="0.2" mud="0" smoke="0" tclr="0.000 0.000 0.300 0.500 0.000" angMin="0" angMax="64.65" angSm="12.1603" hMin="24.8698" hMax="41.8619" hSm="3.12111" nOn="0" noise="0.230519" n_1="0.0974026" n2="0">
+                <noise frq0="24.8408" oct0="3" prs0="0.3" pow0="4.20143" frq1="31.5" oct1="3" prs1="0.4" pow1="1.2"/>
+            </texture>
+            <texture on="1" file="mntn_marble_pink2_d.jpg" fnorm="mntn_marble2_n.jpg" scale="26.04" surf="Rocks" dust="0" dustS="0.2" mud="0" smoke="0" tclr="0.000 0.500 0.400 0.500 0.000" angMin="24" angMax="90" angSm="15.1999" hMin="-158.268" hMax="381.706" hSm="17.2613" nOn="0" triplanar="1" noise="0.464286" n_1="0.285714" n2="0.330986">
+                <noise frq0="10.4496" oct0="3" prs0="0.3" pow0="2.50265" frq1="22.9755" oct1="3" prs1="0.4" pow1="1.2"/>
+            </texture>
+            <texture on="1" file="marble_ground2_d.jpg" fnorm="marble_ground_n.jpg" scale="26.04" surf="DesertFast" dust="0" dustS="0.2" mud="0" smoke="0" tclr="0.000 0.500 0.400 0.500 0.000" angMin="0" angMax="27" angSm="6.75549" hMin="-118.62" hMax="100" hSm="9.81778" nOn="0" noise="1" n_1="1" n2="0">
+                <noise frq0="6.02396" oct0="3" prs0="0.404317" pow0="1.1693" frq1="31.8469" oct1="3" prs1="0.363014" pow1="4.97445"/>
+            </texture>
+            <texture on="0" file="" fnorm="" scale="4.5" surf="Default" dust="0" dustS="0.2" mud="1" smoke="0" tclr="0.167 1.000 0.200 1.000 0.000" angMin="0" angMax="90" angSm="20" hMin="-300" hMax="300" hSm="20" nOn="0" noise="1" n_1="0" n2="0">
+                <noise frq0="38.2" oct0="3" prs0="0.3" pow0="1.5" frq1="40.5" oct1="3" prs1="0.4" pow1="1.2"/>
+            </texture>
+            <texture on="0" file="" fnorm="" scale="4.5" surf="Default" dust="0" dustS="0.2" mud="1" smoke="0" tclr="0.167 1.000 0.200 1.000 0.000" angMin="0" angMax="90" angSm="20" hMin="-300" hMax="300" hSm="20" nOn="0" noise="1" n_1="0" n2="0">
+                <noise frq0="42.2" oct0="3" prs0="0.3" pow0="1.5" frq1="43.5" oct1="3" prs1="0.4" pow1="1.2"/>
+            </texture>
+            <texture road="1" surf="roadGravel" dust="0" dustS="0.2" mud="0" smoke="0" tclr="0.917 0.133 0.750 0.600 0.000"/>
+            <texture road="2" surf="roadGravel" dust="0" dustS="0.2" mud="0" smoke="0" tclr="0.000 0.000 0.700 0.600 0.000"/>
+            <texture road="3" surf="roadDesert" dust="0" dustS="0" mud="0" smoke="0" tclr="0.917 0.667 0.300 0.400 0.000"/>
+            <texture road="4" surf="roadGravel" dust="0" dustS="0.2" mud="0" smoke="0" tclr="0.000 0.500 0.400 0.500 0.000"/>
+            <par dust="Dust" mud="Mud" smoke="Smoke" flMud="FluidMudWhite" flMudSoft="FluidMudWhite"/>
+        </terrain>
+    </terrains>
+    <veget densGrass="0.06829512" densTrees2="2.0106452" grDensSmooth="6" trRdDist="4">
+        <grass on="1" mtr="grass10" cl="0.940 0.851 3.000 1.000 0.000" dens="0.065407366" chan="0" minSx="1.58" maxSx="1.93" minSy="1.31" maxSy="1.55"/>
+        <grass on="1" mtr="grass4m" cl="0.952 0.221 1.542 1.000 0.000" dens="0.017546007" chan="0" minSx="1.82" maxSx="2.8" minSy="1.22" maxSy="2.26"/>
+        <grass on="1" mtr="grass20p" cl="0.921 0.839 1.000 1.000 0.000" dens="0.05364749" chan="1" minSx="1.22" maxSx="1.44" minSy="2.15" maxSy="2.5"/>
+        <grass on="1" mtr="grass3m" dens="0.0718018" chan="3" minSx="0.94" maxSx="2.02" minSy="0.98" maxSy="2.11"/>
+        <grass on="1" mtr="grassX13p" cl="0.041 0.905 1.000 1.000 0.000" dens="0.0728228" chan="0" minSx="2.5" maxSx="2.84" minSy="2.32" maxSy="2.93"/>
+        <grass on="0" mtr="grassZ1r" cl="0.826 0.496 1.000 1.000 0.000" dens="0.04897013" chan="0" minSx="1.87" maxSx="2.23" minSy="1.86" maxSy="2.26"/>
+        <grass on="0" mtr="grassJungle" dens="0.1" chan="0" minSx="1.2" maxSx="1.6" minSy="1.2" maxSy="1.6"/>
+        <grass on="0" mtr="grassJungle" dens="0.1" chan="0" minSx="1.2" maxSx="1.6" minSy="1.2" maxSy="1.6"/>
+        <grass on="0" mtr="grassJungle" dens="0.1" chan="0" minSx="1.2" maxSx="1.6" minSy="1.2" maxSy="1.6"/>
+        <gchan amin="0" amax="11.1111" asm="3.68846" hmin="0" hmax="50" hsm="0.71541816" ns="0" frq="25" oct="3" prs="0.3" pow="1.2" rd="0.217284"/>
+        <gchan amin="3.69863" amax="22.8082" asm="6.58711" hmin="0" hmax="300" hsm="1.1734266" ns="0" frq="35.9164" oct="3" prs="0.380576" pow="1.6899" rd="0.0987654"/>
+        <gchan amin="6.88889" amax="14.6667" asm="7.41838" hmin="0" hmax="300" hsm="1.1734266" ns="0" frq="37" oct="3" prs="0.3" pow="1.2" rd="0.138271"/>
+        <gchan amin="0" amax="10" asm="3.04832" hmin="0" hmax="300" hsm="1.1734266" ns="0.352518" frq="34.1028" oct="3" prs="0.346043" pow="1.2" rd="0.177778"/>
+        <layer on="1" name="crystal_flower_pink.mesh" dens="0.02912711" minScale="0.8" maxScale="1.2" ofsY="0" addTrRdDist="2" maxRdist="100" maxTerAng="26.93" minTerH="-100" maxTerH="100" maxDepth="0"/>
+        <layer on="1" name="crystal3_pink.mesh" dens="0.07544178" minScale="0.8" maxScale="1.2" ofsY="0" addTrRdDist="3" maxRdist="100" maxTerAng="26.93" minTerH="-100" maxTerH="100" maxDepth="0"/>
+        <layer on="1" name="crystal_form3_pink.mesh" dens="0.027335111" minScale="1.1569676" maxScale="1.7374856" ofsY="0" addTrRdDist="3" maxRdist="100" maxTerAng="26.93" minTerH="-100" maxTerH="100" maxDepth="0"/>
+        <layer on="1" name="crystal4_pink.mesh" dens="0.05506844" minScale="0.8" maxScale="1.2" ofsY="0" addTrRdDist="3" maxRdist="100" maxTerAng="26.93" minTerH="-100" maxTerH="100" maxDepth="0"/>
+        <layer on="1" name="crystal_form1_pink.mesh" dens="0.04107378" minScale="0.8" maxScale="1.2" ofsY="0" addTrRdDist="4" maxRdist="100" maxTerAng="32.68864" minTerH="-100" maxTerH="100" maxDepth="0"/>
+        <layer on="1" name="crystal_form2_pink.mesh" dens="0.033856" minScale="0.8" maxScale="1.2" ofsY="0" addTrRdDist="5" maxRdist="100" maxTerAng="26.93" minTerH="-100" maxTerH="100" maxDepth="0"/>
+        <layer on="1" name="crystal2_pink.mesh" dens="0.060188442" minScale="0.8" maxScale="1.2" ofsY="0" addTrRdDist="1" maxRdist="100" maxTerAng="15.375999" minTerH="-100" maxTerH="200" maxDepth="0"/>
+        <layer on="1" name="crystal1_pink.mesh" dens="0.05506844" minScale="0.8" maxScale="1.2" ofsY="0" addTrRdDist="2" maxRdist="100" maxTerAng="20.736" minTerH="-100" maxTerH="100" maxDepth="0"/>
+        <layer on="0"/>
+        <layer on="0"/>
+        <layer on="0"/>
+        <layer on="0"/>
+        <layer on="0"/>
+        <layer on="0"/>
+        <layer on="0"/>
+        <layer on="0"/>
+        <layer on="0"/>
+        <layer on="0"/>
+        <layer on="0"/>
+        <layer on="0"/>
+        <layer on="0"/>
+        <layer on="0"/>
+        <layer on="0"/>
+        <layer on="0"/>
+        <layer on="0"/>
+    </veget>
+    <cam pos="167.88152 74.89846 133.1186" dir="-0.70162547 -0.29389518 -0.6491127"/>
+    <objects/>
+    <emitters/>
+    <collectible/>
+    <fields/>
+</scene>
