@@ -4,7 +4,7 @@
     <start pos="93.5533 -71.9223 3.52376" rot="0.005176 -0.017637 -0.275356 -0.961188" pos2="0 0 0" rot2="0 0 0 1"/>
     <ror1 aA="0.1" lA="1.6" lD="1.6" lS="0.9" fg="1" wtr="0" yW="-0.8" tr="2.2823737" gr="4"/>
     <ror2 rtx="1" col="0" d="10" a="12" h="-0.45" wx="0.6" wy="1" v="11" sc="0.9" oy="0"/>
-    <sound ambient="" reverbs="Rocky"/>
+    <sound ambient="rain-leaves-1medium" vol="0.6" reverbs="Rocky"/>
     <sky material="sky/dusk_stormy_01_brown" rainName="RainFastA" rainEmit="601" skyYaw="-97.5"/>
     <fog color="0.149 0.295 0.559 1.000 0.000" color2="0.138 0.227 0.161 1.000 0.000" linStart="96.4693" linEnd="1261.95"/>
     <fogH color="0.586 0.270 1.000 1.000 0.000" height="-300" dens="100" linStart="0" linEnd="400"/>

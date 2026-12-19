@@ -4,7 +4,7 @@
     <start pos="102.307 8.20158 -3.25542" rot="0 1.77636e-15 -0.999981 -0.00681084" pos2="0 0 0" rot2="0 0 0 1"/>
     <ror1 aA="0.1" lA="1.6" lD="1.6" lS="0.9" fg="1" wtr="0" yW="-0.8" tr="1" gr="4"/>
     <ror2 rtx="1" col="0" d="10" a="12" h="-0.45" wx="0.6" wy="1" v="8" sc="0.9" oy="0"/>
-    <sound ambient="" reverbs="Forest"/>
+    <sound ambient="heavy-rain-wind3-low" vol="0.4" reverbs="Forest"/>
     <sky material="sky/dawn_01" rainName="Snow" rainEmit="999" rain2Name="SnowStorm" rain2Emit="4110" windAmt="2.30345" skyYaw="-65.454544"/>
     <fog color="0.165 0.209 0.941 0.850 0.000" color2="0.126 0.368 0.262 0.907 0.000" linStart="43.2924" linEnd="146.815"/>
     <fogH color="0.583 0.306 1.000 1.000 0.000" height="-300" dens="100" linStart="0" linEnd="400"/>
