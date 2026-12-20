@@ -4,7 +4,7 @@
     <start pos="126.705 -20.5429 39.1983" rot="0.067462 0.040826 -0.977318 0.196601" pos2="0 0 0" rot2="0 0 0 1"/>
     <ror1 aA="0.1" lA="1.6" lD="1.6" lS="0.9" fg="1" wtr="0" yW="-0.8" tr="1" gr="4"/>
     <ror2 rtx="1" col="0" d="10" a="12" h="-0.45" wx="0.6" wy="1" v="8" sc="0.9" oy="0"/>
-    <sound ambient="" reverbs="Jungle"/>
+    <sound ambient="rain-leaves-1medium" vol="0.5" reverbs="Jungle"/>
     <sky material="sky/sunset_04_yellow" rainName="RainFastA" rainEmit="195" skyYaw="46.363632"/>
     <fog color="0.180 0.264 0.750 1.000 0.000" color2="0.372 0.217 0.353 0.900 0.000" linStart="97.2858" linEnd="591.567"/>
     <fogH color="0.250 0.494 0.172 1.000 0.000" height="45.614" dens="39.8038" linStart="0" linEnd="28.9445"/>
@@ -31,11 +31,11 @@
             <texture on="0" file="" fnorm="" scale="4.5" surf="Default" dust="0" dustS="0.2" mud="1" smoke="0" tclr="0.167 1.000 0.200 1.000 0.000" angMin="0" angMax="90" angSm="20" hMin="-300" hMax="300" hSm="20" nOn="0" noise="1" n_1="0" n2="0">
                 <noise frq0="42.2" oct0="3" prs0="0.3" pow0="1.5" frq1="43.5" oct1="3" prs1="0.4" pow1="1.2"/>
             </texture>
-            <texture road="1" surf="roadJungle" dust="0" dustS="0.2" mud="0.2" smoke="0" tclr="0.139 0.600 0.400 0.800 0.000"/>
+            <texture road="1" surf="roadJungle" dust="0.5" dustS="0.6" mud="0.6" smoke="0.1" tclr="0.139 0.600 0.400 0.800 0.000"/>
             <texture road="2" surf="Default" dust="0" dustS="0.2" mud="0" smoke="0" tclr="0.160 0.500 0.200 0.700 0.000"/>
             <texture road="3" surf="Default" dust="0" dustS="0.2" mud="0" smoke="0" tclr="0.160 0.500 0.200 0.700 0.000"/>
             <texture road="4" surf="Default" dust="0" dustS="0.2" mud="0" smoke="0" tclr="0.160 0.500 0.200 0.700 0.000"/>
-            <par dust="Dust" mud="Mud" smoke="Smoke"/>
+            <par dust="WetRoad" mud="MudDark" smoke="MudDark"/>
         </terrain>
         <terrain ofsZ="0" triangle="8.519046" diff="1 1 1" horiz="1" veget="0.29656863">
             <texture on="0" file="grass_rocky_d.jpg" fnorm="grass_rocky_n.jpg" scale="27.196629" surf="DesertBumpy" dust="0" dustS="0.2" mud="0.6" smoke="0" tclr="0.184 0.826 0.460 0.700 0.000" angMin="22.0157" angMax="37.1624" angSm="13.1847" hMin="-300" hMax="900" hSm="20" nOn="0" noise="0" n_1="0" n2="0">
@@ -56,11 +56,11 @@
             <texture on="0" file="" fnorm="" scale="4.5" surf="Default" dust="0" dustS="0.2" mud="1" smoke="0" tclr="0.167 1.000 0.200 1.000 0.000" angMin="0" angMax="90" angSm="20" hMin="-300" hMax="300" hSm="20" nOn="0" noise="1" n_1="0" n2="0">
                 <noise frq0="42.2" oct0="3" prs0="0.3" pow0="1.5" frq1="43.5" oct1="3" prs1="0.4" pow1="1.2"/>
             </texture>
-            <texture road="1" surf="roadJungle" dust="0" dustS="0.2" mud="0.2" smoke="0" tclr="0.139 0.600 0.400 0.800 0.000"/>
+            <texture road="1" surf="roadJungle" dust="0.5" dustS="0.6" mud="0.6" smoke="0.1" tclr="0.139 0.600 0.400 0.800 0.000"/>
             <texture road="2" surf="Default" dust="0" dustS="0.2" mud="0" smoke="0" tclr="0.160 0.500 0.200 0.700 0.000"/>
             <texture road="3" surf="Default" dust="0" dustS="0.2" mud="0" smoke="0" tclr="0.160 0.500 0.200 0.700 0.000"/>
             <texture road="4" surf="Default" dust="0" dustS="0.2" mud="0" smoke="0" tclr="0.160 0.500 0.200 0.700 0.000"/>
-            <par dust="Dust" mud="Mud" smoke="Smoke"/>
+            <par dust="WetRoad" mud="MudDark" smoke="MudDark"/>
         </terrain>
     </terrains>
     <veget densGrass="0.2" densTrees2="2.269042" grDensSmooth="1" trRdDist="0">

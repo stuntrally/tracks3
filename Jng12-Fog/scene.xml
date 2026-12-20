@@ -4,7 +4,7 @@
     <start pos="70.4028 101.473 -12.0611" rot="0.043162 0.00916801 0.907827 0.417063" pos2="0 0 0" rot2="0 0 0 1"/>
     <ror1 aA="0.1" lA="1.6" lD="1.6" lS="0.9" fg="1" wtr="1" yW="2.043007" tr="2.2338998" gr="4"/>
     <ror2 rtx="1" col="0" d="10" a="12" h="-0.45" wx="0.6" wy="1" v="12" sc="0.9" oy="0"/>
-    <sound ambient="" reverbs="Jungle"/>
+    <sound ambient="rain5-1close-norm" vol="0.6" reverbs="Jungle"/>
     <sky material="sky/cloudy_03_grey" rainName="RainFine" rainEmit="1297" rain2Name="RainFast" rain2Emit="2642" skyYaw="-60"/>
     <fog color="0.581 0.215 0.370 0.911 0.000" color2="0.591 0.171 0.410 0.860 0.000" linStart="0" linEnd="112.813"/>
     <fogH color="0.548 0.149 0.266 1.000 0.000" height="15.375" dens="16.245" linStart="0" linEnd="84.05"/>
@@ -33,11 +33,11 @@
             <texture on="0" file="" fnorm="" scale="4.5" surf="Default" dust="0" dustS="0.2" mud="1" smoke="0" tclr="0.167 1.000 0.200 1.000 0.000" angMin="0" angMax="90" angSm="20" hMin="-300" hMax="300" hSm="20" nOn="0" noise="1" n_1="0" n2="0">
                 <noise frq0="42.2" oct0="3" prs0="0.3" pow0="1.5" frq1="43.5" oct1="3" prs1="0.4" pow1="1.2"/>
             </texture>
-            <texture road="1" surf="roadJungleWet" dust="0" dustS="0.2" mud="0.6" smoke="0" tclr="0.200 0.625 0.080 0.800 0.000"/>
+            <texture road="1" surf="roadJungleWet" dust="0.7" dustS="0.6" mud="0.8" smoke="0.1" tclr="0.200 0.625 0.080 0.800 0.000"/>
             <texture road="2" surf="Default" dust="0" dustS="0.2" mud="0" smoke="0" tclr="0.160 0.500 0.200 0.700 0.000"/>
             <texture road="3" surf="Default" dust="0" dustS="0.2" mud="0" smoke="0" tclr="0.160 0.500 0.200 0.700 0.000"/>
             <texture road="4" surf="Default" dust="0" dustS="0.2" mud="0" smoke="0" tclr="0.160 0.500 0.200 0.700 0.000"/>
-            <par dust="Dust" mud="MudDark" smoke="Smoke"/>
+            <par dust="WetRoad" mud="MudDark" smoke="MudDark"/>
         </terrain>
     </terrains>
     <veget densGrass="0.15" densTrees2="2.5761333" grDensSmooth="3" trRdDist="0">

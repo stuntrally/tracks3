@@ -4,7 +4,7 @@
     <start pos="-51.8478 580.396 0.227734" rot="-0.00237887 0.000101353 0.999104 0.0423268" pos2="0 0 0" rot2="0 0 0 1"/>
     <ror1 aA="0.1" lA="1.6" lD="1.6" lS="0.9" fg="1" wtr="0" yW="-0.8" tr="0.24200054" gr="3.0860214"/>
     <ror2 rtx="1" col="0" d="10" a="12" h="-0.45" wx="0.6" wy="1" v="10" sc="0.9" oy="0"/>
-    <sound ambient="" reverbs="Canyon"/>
+    <sound ambient="rain3-wind" vol="0.8" reverbs="Canyon"/>
     <sky material="sky/cloudy_03_grey" rainName="RainFastA" rainEmit="884" skyYaw="15"/>
     <fog color="0.581 0.215 0.370 0.911 0.000" color2="0.591 0.171 0.410 0.860 0.000" linStart="278.784" linEnd="620.94403"/>
     <fogH color="0.095 0.180 0.266 0.496 0.000" height="-4.6" dens="2" linStart="0" linEnd="21.2695" dmg="0.0419263"/>
@@ -33,11 +33,11 @@
             <texture on="0" file="" fnorm="" scale="4.5" surf="Default" dust="0" dustS="0.2" mud="1" smoke="0" tclr="0.167 1.000 0.200 1.000 0.000" angMin="0" angMax="90" angSm="20" hMin="-300" hMax="300" hSm="20" nOn="0" noise="1" n_1="0" n2="0">
                 <noise frq0="42.2" oct0="3" prs0="0.3" pow0="1.5" frq1="43.5" oct1="3" prs1="0.4" pow1="1.2"/>
             </texture>
-            <texture road="1" surf="roadGravel" dust="0" dustS="1" mud="0.8" smoke="0" tclr="0.103 1.000 0.210 0.800 0.000"/>
+            <texture road="1" surf="roadGravel" dust="0" dustS="1" mud="0.8" smoke="0.1" tclr="0.103 1.000 0.210 0.800 0.000"/>
             <texture road="2" surf="Asphalt" dust="0" dustS="0.9" mud="0" smoke="0" tclr="0.000 0.000 0.000 0.000 0.000"/>
             <texture road="3" surf="roadDesert" dust="0.4" dustS="0.9" mud="0" smoke="0" tclr="0.123 0.486 0.700 0.700 0.000"/>
-            <texture road="4" surf="roadGravel" dust="0" dustS="0.2" mud="0" smoke="0" tclr="0.167 0.500 0.400 0.800 0.000"/>
-            <par dust="DustW" mud="MudDark" smoke="Smoke"/>
+            <texture road="4" surf="roadGravel" dust="0" dustS="0.2" mud="0.7" smoke="0.1" tclr="0.167 0.500 0.400 0.800 0.000"/>
+            <par dust="DustW" mud="MudDark" smoke="Mud"/>
         </terrain>
     </terrains>
     <veget densGrass="0.254255" densTrees2="0.69761294" grDensSmooth="2" trRdDist="0">
