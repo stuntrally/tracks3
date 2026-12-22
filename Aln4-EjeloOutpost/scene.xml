@@ -11,7 +11,7 @@
     <light pitch="25" yaw="0" ambient="0.000 0.000 0.725 3.000 0.000" diffuse="0.000 0.000 0.750 3.000 0.000" specular="0.132 0.399 0.859 3.000 0.000"/>
     <wind ofs="0" amp="0.3" fq="0.4" yaw="0.2"/>
     <fluids>
-        <fluid hq="2" name="water cyan" pos="-0.166774 -60.3972 0.450912" rot="0 0 0" size="71516 40 71515.2" tile="0.00745452 0.00745452"/>
+        <fluid hq="2" name="water cyan" pos="-0.166774 -60.3972 0.450912" rot="0 0 0" size="31516 340 31515.2" tile="0.00745452 0.00745452"/>
         <fluid hq="2" name="water cyan" pos="-42.3408 3.82178 -22.9408" rot="0 0 0" size="652.346 40 757.67" tile="0.01 0.01"/>
     </fluids>
     <terrains>
