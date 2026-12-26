@@ -1,5 +1,5 @@
 <scene>
-    <ver num="3203" baseTrk="" secEd="147"/>
+    <ver num="3405" baseTrk="" secEd="701"/>
     <car tires="0"/>
     <start pos="-191.038 -8.74176 0.6" rot="1.64091e-13 -1e-06 0.0158298 -0.99988" pos2="0 0 0" rot2="0 0 0 1"/>
     <ror1 aA="0.1" lA="1.6" lD="1.6" lS="0.9" fg="1" wtr="0" yW="-0.8" tr="1" gr="4"/>
@@ -10,7 +10,10 @@
     <fogH color="0.586 0.270 1.000 1.000 0.000" height="-300" dens="100" linStart="0" linEnd="400"/>
     <light pitch="33" yaw="10" ambient="0.000 0.000 0.550 1.000 0.000" diffuse="0.000 0.000 0.497 0.000 0.000" specular="0.167 0.020 0.108 0.000 0.000"/>
     <wind ofs="0" amp="0.3" fq="0.4" yaw="0.2"/>
-    <fluids/>
+    <fluids>
+        <fluid hq="2" name="water blue" pos="-72.25773 7.313489 -121.21639" rot="0 0 0" size="40.563587 9.039511 23.624964" tile="0.01 0.01"/>
+        <fluid hq="2" name="water blue" pos="127.98502 -0.06943594 -61.05335" rot="0 0 0" size="108.48466 20 111.204254" tile="0.01 0.01"/>
+    </fluids>
     <terrains>
         <terrain ofsZ="1.60633" triangle="1.60633" diff="0.9144429 0.90974945 0.90506405">
             <texture on="1" file="island_sand2_d.jpg" fnorm="desert_sand2_n.jpg" scale="11.9686" surf="DesertFast" dust="0" dustS="0.2" mud="0.1" smoke="0" tclr="0.167 0.200 0.500 0.700 0.000" angMin="0" angMax="19.0215" angSm="8.79854" hMin="-300" hMax="300" hSm="20" nOn="0" noise="1" n_1="0" n2="1">
@@ -78,7 +81,7 @@
         <layer on="0"/>
         <layer on="0"/>
     </veget>
-    <cam pos="-294.953 41.5055 66.74294" dir="0.876418 -0.15431191 -0.45615715"/>
+    <cam pos="-376.31223 64.30234 144.45113" dir="0.80228835 -0.23318867 -0.5495056"/>
     <objects/>
     <emitters/>
     <collectible/>
